@@ -24,7 +24,7 @@
     <parent>
         <artifactId>jaas</artifactId>
         <groupId>org.hitachivantara.karaf.jaas</groupId>
-        <version>4.4.6-2026.10.21</version>
+        <version>4.4.6-2026.12.02</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -35,7 +35,7 @@
 
     <properties>
         <appendedResourcesDirectory>${basedir}/../../etc/appended-resources</appendedResourcesDirectory>
-        <pentaho-apache-karaf.version>4.4.6-2026.10.21</pentaho-apache-karaf.version>
+        <pentaho-apache-karaf.version>4.4.6-2026.12.02</pentaho-apache-karaf.version>
     </properties>
 
     <dependencyManagement>
