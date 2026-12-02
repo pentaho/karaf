@@ -42,6 +42,7 @@ Version | Date | Changes
 4.4.6-2026.07.06 | 7/06/2026 | Upgraded jline to 3.30.15 (still [PPP-6680](https://pentaho-eng.atlassian.net/browse/PPP-6680))
 4.4.6-2026.10.12 | 10/12/2026 | Upgraded sshd to 2.20.0 ([PPP-7074](https://pentaho-eng.atlassian.net/browse/PPP-7074))
 4.4.6-2026.10.21 | 10/21/2026 | Upgraded cxf to 3.6.13 ([PPP-7511](https://pentaho-eng.atlassian.net/browse/PPP-7511))
+4.4.6-2026.12.02 | 12/02/2026 | Upgraded Commons Codec to 1.23.0 ([PPP-7671](https://pentaho-eng.atlassian.net/browse/PPP-7671))
 
 
 ## Karaf modules removed/ignored on the Pentaho fork:
